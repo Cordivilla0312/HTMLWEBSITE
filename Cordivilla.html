@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Jeane Cordivilla - Portfolio</title>
+  <style>
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #e6f0ff);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background: #fff;
+      padding: 40px 35px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(255, 105, 180, 0.25);
+      width: 420px;
+      text-align: center;
+      border: 3px solid #ffcce0;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    /* floating animation */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+
+    .profile-pic {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 4px solid transparent;
+      background: linear-gradient(135deg, #ff99cc, #cc99ff);
+      padding: 5px;
+      object-fit: cover;
+      margin-bottom: 20px;
+      box-shadow: 0 0 20px rgba(255, 153, 204, 0.6);
+      transition: transform 0.3s ease;
+    }
+
+    .profile-pic:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(204, 153, 255, 0.8);
+    }
+
+    h2 {
+      margin: 10px 0;
+      color: #ff4da6;
+      font-size: 28px;
+      font-weight: bold;
+      text-shadow: 1px 1px 2px rgba(255, 182, 193, 0.6);
+    }
+
+    p {
+      margin: 8px 0;
+      color: #444;
+      font-size: 15px;
+      line-height: 1.5em;
+    }
+
+    .label {
+      font-weight: bold;
+      background: linear-gradient(135deg, #ff66b2, #cc66ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .motto {
+      font-style: italic;
+      color: #666;
+      margin-top: 10px;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 18px;
+      background: linear-gradient(135deg, #ff66b2, #cc66ff);
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 12px 24px;
+      border-radius: 30px;
+      transition: 0.3s ease;
+      box-shadow: 0 4px 12px rgba(204, 102, 255, 0.4);
+    }
+    a:hover {
+      background: linear-gradient(135deg, #cc66ff, #ff66b2);
+      transform: scale(1.07);
+      box-shadow: 0 6px 18px rgba(255, 105, 180, 0.5);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Profile Picture -->
+    <img src="493325940_1719124079000092_4691132752876562317_n.jpg" alt="Love Jeane Cordivilla" class="profile-pic">
+
+    <!-- Info Section -->
+    <h2>Love Jeane Cordivilla</h2>
+    <p><span class="label">Program:</span> Bachelor of Science in Information Technology</p>
+    <p><span class="label">Year & Section:</span> BSIT-3J</p>
+    <p><span class="label">Skills:</span> 🌸 Web Development | ✨ Creativity | 💡 Problem-Solving | 🤝 Teamwork</p>
+    <p class="motto">"Keep learning, keep growing, and always sparkle ✨"</p>
+    <a href="https://www.facebook.com/ljmc.ll" target="_blank">💖 Visit My Facebook</a>
+  </div>
+</body>
+</html>
